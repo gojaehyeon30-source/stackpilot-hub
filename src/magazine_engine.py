@@ -541,6 +541,7 @@ def render_layout(title: str, description: str, body_html: str, config: dict[str
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>{html.escape(title)} | {site_title}</title>
+  <meta name="google-site-verification" content="cs9BPOra-qvtkm25K29A1Fpa6oQbySw6fSC4aC5X1_Y" />
   <meta name="description" content="{html.escape(description)}" />
   <meta property="og:title" content="{html.escape(title)}" />
   <meta property="og:description" content="{html.escape(description)}" />
