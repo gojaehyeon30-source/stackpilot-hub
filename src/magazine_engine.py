@@ -543,7 +543,7 @@ def render_layout(title: str, description: str, body_html: str, config: dict[str
   <meta name="description" content="{html.escape(description)}" />
   <meta property="og:title" content="{html.escape(title)}" />
   <meta property="og:description" content="{html.escape(description)}" />
-  <meta name='impact-site-verification' value='bc79ff58-bea2-473a-9ac5-49a1aae1ca35'>
+  <meta name='impact-site-verification' content='bc79ff58-bea2-473a-9ac5-49a1aae1ca35'>
   <style>{BASE_CSS}</style>
 </head>
 <body>
