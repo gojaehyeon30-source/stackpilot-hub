@@ -537,9 +537,9 @@ def render_layout(title: str, description: str, body_html: str, config: dict[str
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
+  <meta name='impact-site-verification' value='17396682-535a-48a6-a3b7-6967083164ae'>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name='impact-site-verification' value='bc79ff58-bea2-473a-9ac5-49a1aae1ca35'>
   <title>{html.escape(title)} | {site_title}</title>
   <meta name="description" content="{html.escape(description)}" />
   <meta property="og:title" content="{html.escape(title)}" />
