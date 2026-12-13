@@ -1,0 +1,66 @@
+{
+  "site_title": "StackPilot Guide",
+  "site_subtitle": "Independent B2B SaaS, AI Automation & Productivity Software Comparisons",
+  "site_url": "",
+  "contact_email": "contact@example.com",
+  "disclosure_text": "Disclosure: StackPilot Guide is reader-supported. When you sign up for software through links on our site, we may earn an affiliate commission at no extra cost to you. Our comparisons follow strict editorial standards.",
+  "forbidden_terms": [
+    "100% free forever",
+    "guaranteed profit",
+    "hacked version",
+    "cracked software",
+    "get rich quick",
+    "unofficial coupon leak"
+  ],
+  "tools": {
+    "notion": {
+      "name": "Notion",
+      "category": "Workspace & Docs",
+      "short_desc": "All-in-one wiki, docs, and lightweight project database for solo builders and small teams.",
+      "cta_text": "Explore Notion Plans",
+      "url": "https://www.notion.so/"
+    },
+    "clickup": {
+      "name": "ClickUp",
+      "category": "Project Management",
+      "short_desc": "Feature-dense task hierarchy, time tracking, and sprint management for growing agencies.",
+      "cta_text": "Explore ClickUp Plans",
+      "url": "https://clickup.com/"
+    },
+    "monday": {
+      "name": "monday.com",
+      "category": "Work OS",
+      "short_desc": "Visual workflows, client boards, and structured team dashboards with minimal onboarding friction.",
+      "cta_text": "Explore monday.com",
+      "url": "https://monday.com/"
+    },
+    "make": {
+      "name": "Make (Integromat)",
+      "category": "Workflow Automation",
+      "short_desc": "Visual multi-step automation builder with granular JSON control and lower per-operation cost.",
+      "cta_text": "Explore Make Automation",
+      "url": "https://www.make.com/"
+    },
+    "zapier": {
+      "name": "Zapier",
+      "category": "Workflow Automation",
+      "short_desc": "Largest app integration catalog (7,000+ apps) designed for fast no-code setup by non-technical teams.",
+      "cta_text": "Explore Zapier Plans",
+      "url": "https://zapier.com/"
+    },
+    "hubspot": {
+      "name": "HubSpot CRM",
+      "category": "CRM & Marketing",
+      "short_desc": "Unified CRM, email sequences, and landing pages with a generous starter tier for B2B growth.",
+      "cta_text": "Explore HubSpot CRM",
+      "url": "https://www.hubspot.com/"
+    },
+    "pipedrive": {
+      "name": "Pipedrive",
+      "category": "Sales CRM",
+      "short_desc": "Deal-focused visual sales pipeline built for outbound reps who want speed over heavy marketing suites.",
+      "cta_text": "Explore Pipedrive CRM",
+      "url": "https://www.pipedrive.com/"
+    }
+  }
+}
