@@ -1188,5 +1188,83 @@
     "closing": "Choose Mailshake if you need immediate outbound execution with minimal setup, or invest in Clay when hyper-targeted account research drives your deal size. Whichever side you start with, connect your outbound engine to a clean CRM and automation backbone using the tools compared below.",
     "drafted_at": "2026-12-14 03:39:57",
     "published_at": "2026-12-14"
+  },
+  {
+    "content_id": "SP-2026-103",
+    "slug": "hubspot-vs-pipedrive-make-lean-sales-stack-2026",
+    "category": "CRM & Automation",
+    "title": "HubSpot vs Pipedrive + Make: Which Lean B2B Sales Stack Costs Less to Scale in 2026?",
+    "meta_description": "HubSpot Professional jumps sharply in price as contacts grow. Compare scaling on HubSpot versus combining Pipedrive, Make, and Notion for a cost-controlled B2B sales stack.",
+    "target_tools": [
+      "hubspot",
+      "pipedrive",
+      "make",
+      "notion"
+    ],
+    "include_finder": true,
+    "intro": "Every growing B2B team eventually hits the CRM pricing cliff. A platform that feels affordable at three users can unexpectedly triple in annual cost once you need custom workflow automation, multiple pipelines, or larger marketing contact tiers. Here is a practical breakdown of scaling all-in on HubSpot versus building a modular stack around Pipedrive, Make, and Notion.",
+    "comparison_table": {
+      "title": "All-in-One HubSpot vs Modular Pipedrive + Make Stack (10-Person Team)",
+      "headers": [
+        "Dimension",
+        "HubSpot (All-in-One)",
+        "Pipedrive + Make + Notion",
+        "Strategic Winner"
+      ],
+      "rows": [
+        [
+          "Native Ecosystem Polish",
+          "Unified CRM, marketing, service & reporting",
+          "Best-of-breed modules linked via API",
+          "HubSpot"
+        ],
+        [
+          "Cost Predictability at Scale",
+          "Steep jump from Starter to Pro tiers",
+          "Linear seat pricing + low-cost ops",
+          "Pipedrive + Make"
+        ],
+        [
+          "Workflow Customization",
+          "Strong native workflows on Pro+",
+          "Near-unlimited logic via Make scenarios",
+          "Tie (budget favors Make)"
+        ],
+        [
+          "Knowledge & Deal Rooms",
+          "Basic playbooks on higher tiers",
+          "Rich client wikis & SOPs inside Notion",
+          "Notion integration"
+        ]
+      ]
+    },
+    "sections": [
+      {
+        "heading": "1. The Hidden Cost Curve of All-in-One CRMs",
+        "paragraphs": [
+          "HubSpot's free CRM and Starter tiers offer exceptional value for early-stage teams. However, once your operation requires multi-branch workflow automation, custom attribution reporting, or sequence branching, upgrading to Professional tiers introduces both higher per-seat minimums and mandatory onboarding fees.",
+          "If your organization actively uses HubSpot's CMS, marketing hub, and service desk together, the convenience of one single database still justifies the premium. If you only use 30% of the suite, you end up subsidizing modules your reps never touch."
+        ],
+        "bullets": [
+          "Audit marketing contact limits quarterly so unengaged cold leads do not push you into a higher billing bracket.",
+          "Factor in required onboarding packages and seat minimums when calculating 24-month total cost."
+        ]
+      },
+      {
+        "heading": "2. How the Modular Stack (Pipedrive + Make + Notion) Closes the Gap",
+        "paragraphs": [
+          "A composable stack separates deal execution from automation logic and internal documentation. Pipedrive keeps your sales reps focused on moving deals across clean pipeline stages, while Make handles cross-app automation—such as enriching new leads, generating proposals, and pinging Slack when high-value deals stall.",
+          "Pairing that pipeline with Notion allows your team to automatically spin up structured client onboarding pages and deal rooms the moment a Pipedrive opportunity moves to Closed-Won."
+        ],
+        "bullets": [
+          "Replace expensive enterprise CRM workflow add-ons with $9–$29/month Make scenarios.",
+          "Keep sales playbooks, battlecards, and onboarding checklists inside Notion without paying per-seat CRM add-ons.",
+          "Swap individual tools later without migrating your entire operational backbone."
+        ]
+      }
+    ],
+    "closing": "If you prioritize zero-friction single-vendor administration and have the budget for Professional tiers, HubSpot remains hard to beat. If you want maximum automation power per dollar spent as headcount grows, pairing Pipedrive with Make and Notion gives you enterprise workflow control on a startup budget.",
+    "drafted_at": "2026-12-14 09:37:33",
+    "published_at": "2026-12-14"
   }
 ]
